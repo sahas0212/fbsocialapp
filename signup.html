@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FBSocial - Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- MAIN TWO-COLUMN LAYOUT -->
+    <main class="main-layout">
+
+        <!-- LEFT: Static hero panel -->
+        <div class="left-panel">
+            <h1 class="fb-logo-big">FB Social</h1>
+            <p class="hero-text">It's quick and easy to join. Connect with friends and the world around you.</p>
+        </div>
+
+        <!-- RIGHT: Dynamic signup UI -->
+        <div class="right-panel">
+            <div class="login-card">
+                <h2 class="card-title">Create a new account</h2>
+                <p class="card-subtitle">It's quick and easy.</p>
+                <hr class="divider-top">
+
+                <form onsubmit="handleSignup(event)">
+
+                    <div class="name-row">
+                        <div>
+                            <input type="text" id="firstname" placeholder="First name">
+                            <span class="error-msg" id="firstname-error"></span>
+                        </div>
+                        <div>
+                            <input type="text" id="lastname" placeholder="Last name">
+                            <span class="error-msg" id="lastname-error"></span>
+                        </div>
+                    </div>
+
+                    <input type="text" id="signup-email" placeholder="Mobile number or email address">
+                    <span class="error-msg" id="signup-email-error"></span>
+
+                    <input type="password" id="signup-password" placeholder="New password">
+                    <span class="error-msg" id="signup-password-error"></span>
+
+                    <input type="password" id="confirm-password" placeholder="Confirm password">
+                    <span class="error-msg" id="confirm-password-error"></span>
+
+                    <div class="terms">
+                        <label class="terms-conditions">
+                            <input type="checkbox" id="terms-check">
+                            I agree to the <a href="#">Terms and Conditions</a>
+                        </label>
+                        <span class="error-msg" id="terms-error"></span>
+                    </div>
+
+                    <button type="submit" class="btn-login btn-green">Sign Up</button>
+
+                    <p class="login-link-text">Already have an account? <a href="login.html">Log In</a></p>
+
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socail-FB-app - Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- MAIN TWO-COLUMN LAYOUT -->
+    <main class="main-layout">
+
+        <!-- LEFT: Static hero panel -->
+        <div class="left-panel">
+            <h1 class="fb-logo-big">FB Social</h1>
+            <p class="hero-text">Connect with friends and the world around you on FB Social.</p>
+        </div>
+
+        <!-- RIGHT: Dynamic login UI -->
+        <div class="right-panel">
+            <div class="login-card">
+                <form onsubmit="handleLogin(event)">
+
+                    <input type="text" id="email" placeholder="Email address or phone number">
+                    <span class="error-msg" id="email-error"></span>
+
+                    <input type="password" id="password" placeholder="Password">
+                    <span class="error-msg" id="password-error"></span>
+
+                    <button type="submit" class="btn-login">Log in</button>
+
+                    <div class="text-center">
+                        <a href="forgot.html" class="forgot-link">Forgotten password?</a>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div class="create-account-wrap">
+                        <a href="signup.html" class="btn-create">Create new account</a>
+                    </div>
+
+                </form>
+
+                <p class="create-page-text">
+                    <strong>Create a Page</strong> for a celebrity, brand or business.
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+   <div id="footer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

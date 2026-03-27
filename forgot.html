@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fb Social - Forgot Password</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- MAIN TWO-COLUMN LAYOUT -->
+    <main class="main-layout">
+
+        <!-- LEFT: Static hero panel -->
+        <div class="left-panel">
+            <h1 class="fb-logo-big">FB Social</h1>
+            <p class="hero-text">Find your account and get back to connecting with friends and the world.</p>
+        </div>
+
+        <!-- RIGHT: Dynamic forgot password UI -->
+        <div class="right-panel">
+            <div class="login-card">
+                <h2 class="card-title">Find Your Account</h2>
+                <hr class="divider-top">
+                <p class="card-subtitle">Enter your email or phone number to reset your password.</p>
+
+                <form onsubmit="handleForgot(event)">
+
+                    <input type="text" id="forgot-email" placeholder="Email address or phone number">
+                    <span class="error-msg" id="forgot-error"></span>
+
+                    <div class="forgot-actions">
+                        <a href="login.html" class="btn-cancel">Cancel</a>
+                        <button type="submit" class="btn-login btn-search">Search</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+     <div id="footer"></div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
